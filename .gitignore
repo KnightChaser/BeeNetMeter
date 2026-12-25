@@ -53,3 +53,12 @@ dkms.conf
 
 # debug information files
 *.dwo
+
+# Meson build directory
+build/
+/build
+
+# Python bytecode
+__pycache__/
+*.pyc
+
