@@ -1,0 +1,6 @@
+option(
+  'btf_path',
+  type: 'string',
+  value: '/sys/kernel/btf/vmlinux',
+  description: 'Path to kernel BTF file used to generate vmlinux.h'
+)
